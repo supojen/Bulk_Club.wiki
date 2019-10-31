@@ -1,4 +1,4 @@
-# there are four tables in the database.
+# There are four tables in the database.
 ## member
          create table IF NOT EXISTS member(                            
          id              integer primary key,                               
