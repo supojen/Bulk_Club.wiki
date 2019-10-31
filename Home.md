@@ -1,4 +1,3 @@
-# In this project, 
 # there are four tables in the database.
 ## member
          create table IF NOT EXISTS member(                            
