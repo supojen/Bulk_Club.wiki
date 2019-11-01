@@ -4,7 +4,7 @@ This is for creating the member into the database
 This is for creating the record into the database
 ### void createCommodity(QString item, float price);
 This is for creating the commodity into the database
-### ===========================================================================
+### ------------------------------------------------------------------------
 
 ### void deleteMember(int id);
 This is for deleting the member from the database
